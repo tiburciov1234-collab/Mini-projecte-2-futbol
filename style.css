@@ -5,14 +5,16 @@ body {
 }
 
 .pagina-proceso,
-.pagina-referencias {
+.pagina-referencias,
+.pagina-detalle {
     min-height: 100vh;
     display: flex;
     flex-direction: column;
 }
 
 .pagina-proceso main,
-.pagina-referencias main {
+.pagina-referencias main,
+.pagina-detalle main {
     flex: 1;
 }
 
@@ -24,6 +26,19 @@ header, footer {
 
 footer {
     text-align: center;
+}
+
+.pie-detalle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 18px max(16px, calc((100% - 1568px) / 2));
+    border-top: 3px solid #d2c8dc;
+}
+
+.pie-detalle p {
+    margin: 0;
+    font-weight: 600;
 }
 
 nav ul {
