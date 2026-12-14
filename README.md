@@ -70,7 +70,7 @@ No hace falta instalar nada ni usar un servidor.
 
 ## Páginas
 
-- **`index.html`**: galería principal con las 10 cartas.
+- **`index.html`**: galería principal con las 12 cartas.
 - **`detalls/<nombre>.html`**: página de detalle de cada carta, con la imagen a tamaño completo, su tipo y un enlace para volver a la galería.
 - **`com-ho-hem-fet.html`**: explicación de las herramientas y tecnologías utilizadas.
 - **`referencias.html`**: fuentes de los logotipos, documentación consultada y herramientas de ayuda.
